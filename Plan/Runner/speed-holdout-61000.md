@@ -1,0 +1,5 @@
+# Prospective speed replication
+
+Recorded before the new rollout. Evaluate seeds 61000 through 61199 inclusive once per speed, with the registered refined ONNX (SHA-256 ec25949a2bb774e66fed8fba58bfe60d90705b154b075aa9ebaada78c69dd0a4), deterministic actions, speeds 7 and 8, default runner settings, no training or intervention. Check the offline implementation against recorded Unity trials on the original seeds first.
+
+Report both completion counts over all 200 courses. Use only mutually completed courses for the obstacle-level endpoint, exactly as in the original analysis. Match geometry and obstacle index. For every obstacle compute A (speed 7 actual timing margin), B (speed 8 margin at the speed 7 takeoff position), and C (speed 8 actual margin). Count (B>A) != (C>A), retaining the original strict-increase convention. Report ties separately. Compare the pooled fraction with 1243/3616, the percentage-point difference, and the number of courses exhibiting any disagreement. This is a descriptive replication; no retrospective equivalence cutoff. No seed replacement. A rollout or parity failure requires diagnosis before interpretation.

@@ -1,0 +1,14 @@
+{
+  "start": 40000,
+  "modelSHA256": "ec25949a2bb774e66fed8fba58bfe60d90705b154b075aa9ebaada78c69dd0a4",
+  "completed": {
+    "7": 200,
+    "8": 200
+  },
+  "paired": 200,
+  "obstacles": 3616,
+  "disagreements": 1243,
+  "courses_with_disagreement": 200,
+  "ties": 0,
+  "discordant_physical_increase": 173
+}
